@@ -1,5 +1,5 @@
-## Image Classification using 
-
+## Image Classification using Neural Networks 
+### (Using tensor flow/theano and kearas , python)
 
 
 ## Feature generation 
@@ -11,14 +11,20 @@ In additional to the feature generation using default Image processing libraries
 * relative size
 * if the object is in the foreground or background 
 
-## Experiements in Image classification - _( Case - Online Apparel portal )_
+## Experiements in Image classification - 
+### _( Case : Online Apparel portal dress classification )_
 
-Step 1 : Collect training samples ( Here jeans v/s Indian traditional dress )
+**Step 1 :** Collect training samples ( Here jeans v/s Indian traditional dress )
+
 I used as low as 150 images for both classes to train.
+![Indian Dresses Training Set](https://github.com/tomtillo/ImageClassification/blob/master/indian.JPG)
+Sample training subset of Indian dresses
+
+![Jeans Training set] ("https://github.com/tomtillo/ImageClassification/blob/master/indian.JPG")
+Sample training subset of jeans
 
 
-Step 2 : Build the train model with epoch = 1 
-
+**Step 2 :** Build the train model with epoch = 1 
 
 
 ***
@@ -41,7 +47,7 @@ val_loss: 1.1921e-07 - val_acc: 1.0000
 
 ***
 
-Step 3 : Run a sample validation  
+**Step 3 : **Run a sample validation  
 Validation size = 15 images ( for both classes ) 
 Got a validation accuracy of 100% - ( after running the training 
 
