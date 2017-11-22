@@ -20,7 +20,7 @@ I used as low as 150 images for both classes to train.
 ![Indian Dresses Training Set](https://github.com/tomtillo/ImageClassification/blob/master/indian.JPG)
 Sample training subset of Indian dresses
 
-![Jeans Training set] ("https://github.com/tomtillo/ImageClassification/blob/master/indian.JPG")
+![Jeans Training set](https://github.com/tomtillo/ImageClassification/blob/master/jeans.JPG)
 Sample training subset of jeans
 
 
@@ -49,9 +49,25 @@ val_loss: 1.1921e-07 - val_acc: 1.0000
 
 **Step 3 : **Run a sample validation  
 Validation size = 15 images ( for both classes ) 
-Got a validation accuracy of 100% - ( after running the training 
+Got a validation accuracy of 100% - ( after running the training several times )
 
-I ran a sample validation with 
+
 Step 4 : Train with epoch = 100 
 Build a train model running it on 100 epochs. 
+and save the model . 
+
+Step 5 : Testing the model .
+Tested it on a new random sample set ( 20 images ) from the portal .
+
+Result : 
+The model gave an alarming 100% accuracy ( Leads me to obvious problems of over-fitting and bad sampling)
+![](https://github.com/tomtillo/ImageClassification/blob/master/result_cloths.JPG)
+
+**Step 6: Model tuning & Next steps**
+My dis-satisfaction with the the 100% accuracy is that of _**over-fitting**_ to the training set.
+Task 1 : Identify images that will be wrongly classified 
+Task 2 : Retrain with divergent training sample set 
+Task 3 : Retrain on multiple classes
+Task 4: Rather than absolute probabilities ( categorical 1/0 ) , assign relative probabilities (softmax)
+
 
